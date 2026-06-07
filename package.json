@@ -1,0 +1,31 @@
+{
+  "name": "docsify-emmet-playground",
+  "version": "0.1.1",
+  "description": "A lightweight Docsify plugin for live Emmet abbreviation expansion and HTML preview.",
+  "keywords": [
+    "docsify",
+    "docsify-plugin",
+    "emmet",
+    "html",
+    "playground"
+  ],
+  "homepage": "https://github.com/lonemonk298/docsify-emmet-playground#readme",
+  "bugs": {
+    "url": "https://github.com/lonemonk298/docsify-emmet-playground/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lonemonk298/docsify-emmet-playground.git"
+  },
+  "license": "MIT",
+  "author": "ZG",
+  "files": [
+    "dist"
+  ],
+  "main": "dist/docsify-emmet-playground.js",
+  "style": "dist/docsify-emmet-playground.css",
+  "scripts": {
+    "demo": "docsify serve demo",
+    "check": "node --check dist/docsify-emmet-playground.js"
+  }
+}
